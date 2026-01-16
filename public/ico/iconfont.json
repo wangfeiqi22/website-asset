@@ -1,0 +1,72 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "2278440",
+      "name": "医院",
+      "font_class": "yiyuan",
+      "unicode": "e664",
+      "unicode_decimal": 58980
+    },
+    {
+      "icon_id": "12498187",
+      "name": "高校",
+      "font_class": "gaoxiao",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "16154182",
+      "name": "党政机关",
+      "font_class": "dangzhengjiguan",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "16470646",
+      "name": "党政机关",
+      "font_class": "bianzu157",
+      "unicode": "e74e",
+      "unicode_decimal": 59214
+    },
+    {
+      "icon_id": "18948409",
+      "name": "升读G5名校",
+      "font_class": "shengduG5mingxiao",
+      "unicode": "e6b8",
+      "unicode_decimal": 59064
+    },
+    {
+      "icon_id": "27909393",
+      "name": "科学研究",
+      "font_class": "kexueyanjiu",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    },
+    {
+      "icon_id": "32263077",
+      "name": "国企",
+      "font_class": "guoqi",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "37497737",
+      "name": "国企库",
+      "font_class": "guoqiku",
+      "unicode": "e683",
+      "unicode_decimal": 59011
+    },
+    {
+      "icon_id": "37728496",
+      "name": "部队",
+      "font_class": "budui",
+      "unicode": "e739",
+      "unicode_decimal": 59193
+    }
+  ]
+}

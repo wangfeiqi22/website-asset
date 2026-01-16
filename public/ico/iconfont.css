@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1722600274415') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-yiyuan:before {
+  content: "\e664";
+}
+
+.icon-gaoxiao:before {
+  content: "\e625";
+}
+
+.icon-dangzhengjiguan:before {
+  content: "\e63b";
+}
+
+.icon-bianzu157:before {
+  content: "\e74e";
+}
+
+.icon-shengduG5mingxiao:before {
+  content: "\e6b8";
+}
+
+.icon-kexueyanjiu:before {
+  content: "\e62e";
+}
+
+.icon-guoqi:before {
+  content: "\e606";
+}
+
+.icon-guoqiku:before {
+  content: "\e683";
+}
+
+.icon-budui:before {
+  content: "\e739";
+}
+

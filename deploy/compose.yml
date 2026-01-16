@@ -1,0 +1,54 @@
+services:
+  mariadb:
+    image: mariadb:10.6.5
+    container_name: mariadb
+    restart: always
+    environment:
+      - MARIADB_USER=mysql
+      - MARIADB_PASSWORD=root
+      - MARIADB_ROOT_PASSWORD=root
+    networks:
+      - d-work-web-site
+    ports:
+      - "3306:3306"
+    volumes:
+      - type: bind
+        source: /home/ico/mariadb/data
+        target: /var/lib/mysql
+      - type: bind
+        source: /home/ico/mariadb/backup
+        target: /backup
+      - type: bind
+        source: /home/ico/mariadb/config
+        target: /etc/mysql/conf.d
+  d-work-web-site-backend:
+    image: 10.1.10.212:8082/egrand-backend/d-work-web-site:prod-e4fd2d2
+    container_name: d-work-web-site-backend
+    restart: always
+    depends_on:
+      - mariadb
+    ports:
+      - "8080:80"
+    networks:
+      - d-work-web-site
+    volumes:
+      - type: bind
+        source: /home/ico/d-work-attachment
+        target: /var/d-work-attachment
+  d-work-web-site:
+    image: 10.1.10.212:8082/egrand-frontend/d-work-web-site:dev-33bdd4a
+    container_name: d-work-web-site
+    restart: always
+    depends_on:
+      - d-work-web-site-backend
+    ports:
+      - "8082:80"
+    networks:
+      - d-work-web-site
+    volumes:
+      - type: bind
+        source: /home/ico/d-work-attachment
+        target: /usr/share/nginx/html/attachment
+
+networks:
+  d-work-web-site: { }

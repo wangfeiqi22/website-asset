@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: fuyao-asset-website
+  name: fuyao-asset-website
+  namespace: kube-public
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fuyao-asset-website
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: fuyao-asset-website
+    spec:
+      containers:
+        - image: 192.168.0.107:8088/backend/website-backend:prod-538c08b
+          imagePullPolicy: Always
+          env:
+            - name: TZ
+              value: Asia/Shanghai
+          name: fuyao-asset-website
+          resources: {}
+      imagePullSecrets:
+        - name: fuyao
+      restartPolicy: Always
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: fuyao-asset-website
+  name: fuyao-asset-website
+  namespace: kube-public
+spec:
+  ports:
+    - port: 80
+      protocol: TCP
+      targetPort: 80
+  selector:
+    app: fuyao-asset-website
